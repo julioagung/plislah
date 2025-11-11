@@ -1,0 +1,4 @@
+Deploy using Netlify
+link url: https://steady-cendol-b3e5b8.netlify.app/
+
+izin banget moga acc
